@@ -12,7 +12,12 @@ class FayziqApp extends StatelessWidget {
       title: 'Fayziq',
       debugShowCheckedModeBanner: false,
       theme: FayziqTheme.lightTheme,
-      initialRoute: AppRoutes.welcome,
+
+      // ✅ Start from Splash
+      initialRoute: AppRoutes.splash,
+
+      // ✅ Centralized routing
+      onGenerateRoute: AppPages.generateRoute,
     );
   }
 }
